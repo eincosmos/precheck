@@ -83,15 +83,6 @@ The rules make the match decision. The AI reads the documents.
 | Fallback OCR | ML Kit |
 | Voice | Android Text-to-Speech |
 
-## Prototype plan
-
-| Date | Goal |
-|---|---|
-| 16 December | Test OCR options on a phone |
-| 17 December | Camera capture and field extraction |
-| 18 December | Name and date matching rules |
-| 19 December | Results screen and voice guidance |
-| 20 December | Testing and demo video |
 
 **Scope:** one scholarship, three English-language document types,
 dummy documents only.
